@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How My Internship Shaped My Career</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+ <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  integrity="sha512-pVrmThK38xkxW0Ax7Anxr1j+vVsEQ9ZQezAVGB8C62VRo+ZNHKn1C9JvwPYZ2Z+pndddjppXZUzE3ZrUW1y1tQ=="
+  crossorigin="anonymous"
+  referrerpolicy="no-referrer"
+/>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #fff;
+      color: #333;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    header {
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+    }
+
+    header .meta {
+      color: #666;
+      margin-top: 8px;
+    }
+
+    .featured-image {
+      width: 100%;
+      height: auto;
+      margin: 20px 0;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    article {
+      margin-bottom: 30px;
+    }
+
+    article h2 {
+      margin-top: 20px;
+      color: #222;
+    }
+
+    article p {
+      margin-bottom: 15px;
+    }
+
+    article p strong {
+      font-weight: bold;
+    }
+
+    article p em {
+      font-style: italic;
+    }
+
+    .share-section {
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    .share-section p {
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    .share-icons a {
+      text-decoration: none;
+      color: #333;
+      margin: 0 10px;
+      font-size: 24px;
+      transition: transform 0.2s;
+    }
+
+    .share-icons a:hover {
+      transform: scale(1.2);
+      color: #0073e6;
+    }
+
+    .scroll-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background-color: #333;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+      display: none;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .dark-mode {
+      background-color: #1e1e1e;
+      color: #f0f0f0;
+    }
+
+    .dark-mode .share-icons a {
+      color: #ccc;
+    }
+
+    .toggle-dark {
+      margin: 20px auto;
+      display: block;
+      background-color: #0073e6;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8em;
+      }
+
+      .share-icons a {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <button class="toggle-dark">Toggle Dark Mode</button>
+
+    <header>
+      <h1>How My Internship Shaped My Career</h1>
+      <p class="meta">July 30, 2025 | By Muhammed Azam</p>
+    </header>
+
+    <img src="/TASKS/task 7/pexels-edmond-dantes-4344340.jpg" alt="Featured" class="featured-image" />
+
+    <article class="fade-in">
+      <p><strong>Internships</strong> are more than just a requirement—they're stepping stones to professional success. My internship at a local software house changed my perspective entirely.</p>
+      <p>I was assigned real-world tasks like web development and client interaction. <em>Initially, I was nervous</em>, but the support I received helped me grow both technically and personally.</p>
+      <h2>Challenges Faced</h2>
+      <p>Not every day was easy. I had to debug complex code and manage tight deadlines. But these challenges taught me resilience and patience.</p>
+      <h2>Lessons Learned</h2>
+      <p>I learned how to collaborate with a team, communicate effectively, and write clean, maintainable code. These lessons still guide me today.</p>
+    </article>
+
+    <section class="share-section fade-in">
+      <p>Share this post:</p>
+      <div class="share-icons">
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+      </div>
+    </section>
+  </div>
+
+  <button class="scroll-top" id="scrollTopBtn">&#8679;</button>
+
+  <script>
+    // Scroll to Top Button
+    const scrollTopBtn = document.getElementById("scrollTopBtn");
+    window.onscroll = function () {
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        scrollTopBtn.style.display = "block";
+      } else {
+        scrollTopBtn.style.display = "none";
+      }
+
+      // Fade-in Elements
+      document.querySelectorAll(".fade-in").forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          el.classList.add("visible");
+        }
+      });
+    };
+
+    scrollTopBtn.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Toggle Dark Mode
+    document.querySelector(".toggle-dark").addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+    });
+  </script>
+</body>
+</html>
+
